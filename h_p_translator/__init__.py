@@ -705,57 +705,6 @@ P_CODES_FR = {
     "P502": "Consulter le fabricant ou le fournisseur pour des informations sur la récupération ou le recyclage",
 }
 
-# ============================================================
-# GHS PICTOGRAM MAPPING
-# ============================================================
-
-PICTOGRAMS = {
-    'GHS01': 'Explosive',
-    'GHS02': 'Flammable',
-    'GHS03': 'Oxidizing',
-    'GHS04': 'Compressed Gas',
-    'GHS05': 'Corrosive',
-    'GHS06': 'Toxic',
-    'GHS07': 'Harmful/Irritant',
-    'GHS08': 'Health Hazard',
-    'GHS09': 'Environmental Hazard',
-}
-
-# Map each H-code to its GHS pictogram(s)
-H_TO_PICTOGRAM = {
-    # Explosive (GHS01)
-    'H200': 'GHS01', 'H201': 'GHS01', 'H202': 'GHS01', 'H203': 'GHS01', 
-    'H204': 'GHS01', 'H205': 'GHS01',
-    # Flammable (GHS02)
-    'H220': 'GHS02', 'H221': 'GHS02', 'H222': 'GHS02', 'H223': 'GHS02',
-    'H224': 'GHS02', 'H225': 'GHS02', 'H226': 'GHS02', 'H227': 'GHS02',
-    'H228': 'GHS02', 'H229': 'GHS02', 'H230': 'GHS02', 'H231': 'GHS02',
-    'H232': 'GHS02', 'H240': 'GHS02', 'H241': 'GHS02', 'H242': 'GHS02',
-    'H250': 'GHS02', 'H251': 'GHS02', 'H252': 'GHS02', 'H260': 'GHS02',
-    'H261': 'GHS02',
-    # Oxidizing (GHS03)
-    'H270': 'GHS03', 'H271': 'GHS03', 'H272': 'GHS03',
-    # Compressed Gas (GHS04)
-    'H280': 'GHS04', 'H281': 'GHS04',
-    # Corrosive (GHS05)
-    'H290': 'GHS05', 'H314': 'GHS05', 'H318': 'GHS05',
-    # Toxic (GHS06)
-    'H300': 'GHS06', 'H301': 'GHS06', 'H310': 'GHS06', 'H311': 'GHS06',
-    'H330': 'GHS06', 'H331': 'GHS06', 'H340': 'GHS06', 'H350': 'GHS06',
-    'H360': 'GHS06', 'H370': 'GHS06', 'H372': 'GHS06',
-    # Health Hazard (GHS08)
-    'H304': 'GHS08', 'H334': 'GHS08', 'H341': 'GHS08', 'H351': 'GHS08',
-    'H361': 'GHS08', 'H362': 'GHS08', 'H371': 'GHS08', 'H373': 'GHS08',
-    # Harmful/Irritant (GHS07)
-    'H302': 'GHS07', 'H303': 'GHS07', 'H305': 'GHS07', 'H312': 'GHS07',
-    'H313': 'GHS07', 'H315': 'GHS07', 'H316': 'GHS07', 'H317': 'GHS07',
-    'H319': 'GHS07', 'H320': 'GHS07', 'H332': 'GHS07', 'H333': 'GHS07',
-    'H335': 'GHS07', 'H336': 'GHS07',
-    # Environmental Hazard (GHS09)
-    'H400': 'GHS09', 'H401': 'GHS09', 'H402': 'GHS09', 'H410': 'GHS09',
-    'H411': 'GHS09', 'H412': 'GHS09', 'H413': 'GHS09',
-}
-
 def translate(code):
     """Translate an H or P code to its meaning."""
     if code in H_CODES:
@@ -866,52 +815,26 @@ def translate_p(codes_string, language="en"):
     return ". ".join(translated)
 
 # ============================================================
-# PICTOGRAM FUNCTIONS
+# GHS PICTOGRAMS
 # ============================================================
+# Label elements live in data/ghs_h_statements.json. See pictograms.py.
 
-def get_pictograms(h_codes_string):
-    """
-    Return a list of pictogram codes for given H-codes.
-    
-    Parameters:
-    - h_codes_string: string of H-codes (e.g., "H301,H315,H319")
-    
-    Returns:
-    - List of pictogram codes (e.g., ['GHS06', 'GHS07'])
-    """
-    if not h_codes_string or h_codes_string == "nan":
-        return []
-    
-    pictograms = []
-    codes = [c.strip() for c in h_codes_string.split(",")]
-    for code in codes:
-        if code in H_TO_PICTOGRAM:
-            pic = H_TO_PICTOGRAM[code]
-            if pic not in pictograms:
-                pictograms.append(pic)
-    return pictograms
-
-def get_pictogram_descriptions(h_codes_string):
-    """
-    Return human-readable pictogram descriptions for given H-codes.
-    
-    Parameters:
-    - h_codes_string: string of H-codes (e.g., "H301,H315,H319")
-    
-    Returns:
-    - List of pictogram descriptions (e.g., ['Toxic', 'Harmful/Irritant'])
-    """
-    pics = get_pictograms(h_codes_string)
-    return [PICTOGRAMS[p] for p in pics if p in PICTOGRAMS]
-
-def get_all_pictograms():
-    """
-    Return the complete pictogram dictionary.
-    
-    Returns:
-    - Dictionary of pictogram codes and their descriptions
-    """
-    return PICTOGRAMS
+from .pictograms import (
+    HAZARD_ENTRIES,
+    H_TO_PICTOGRAM,
+    PICTOGRAMS,
+    get_all_pictograms,
+    get_hazard_entries,
+    get_pictogram_codes,
+    get_pictogram_descriptions,
+    get_pictogram_svg_path,
+    get_pictogram_svg_paths,
+    get_pictograms,
+    get_sds_label,
+    get_sds_pictograms,
+    get_sds_signal_word,
+    get_signal_word,
+)
 
 __all__ = [
     'translate_h',
@@ -921,6 +844,14 @@ __all__ = [
     'get_pictograms',
     'get_pictogram_descriptions',
     'get_all_pictograms',
+    'get_pictogram_codes',
+    'get_signal_word',
+    'get_pictogram_svg_path',
+    'get_pictogram_svg_paths',
+    'get_sds_pictograms',
+    'get_sds_signal_word',
+    'get_sds_label',
+    'get_hazard_entries',
     'H_CODES',
     'H_CODES_AR',
     'H_CODES_FR',
@@ -929,4 +860,5 @@ __all__ = [
     'P_CODES_FR',
     'PICTOGRAMS',
     'H_TO_PICTOGRAM',
+    'HAZARD_ENTRIES',
 ]
