@@ -9,7 +9,12 @@ setup(
     packages=find_packages(),
     include_package_data=True,
     package_data={
-        "h_p_translator": ["data/*.csv"],
+        "h_p_translator": [
+            "data/*.csv",
+            "data/*.json",
+            "data/*.md",
+            "data/pictograms/*.svg",
+        ],
     },
     install_requires=["pandas"],
     python_requires=">=3.8",

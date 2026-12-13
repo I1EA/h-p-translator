@@ -1,0 +1,1830 @@
+{
+  "entries": [
+    {
+      "code": "H200",
+      "hazard_class": "Explosives",
+      "category": "Unstable explosive",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Unstable explosive",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.1.2 (in force). UN GHS Rev.10 deleted this code; Rev.10 uses H209, H210 and H211 instead.",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H201",
+      "hazard_class": "Explosives",
+      "category": "Division 1.1",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Explosive; mass explosion hazard",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.1.2 (in force). UN GHS Rev.10 deleted this code; Rev.10 uses H209, H210 and H211 instead.",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H202",
+      "hazard_class": "Explosives",
+      "category": "Division 1.2",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Explosive; severe projection hazard",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.1.2 (in force). UN GHS Rev.10 deleted this code; Rev.10 uses H209, H210 and H211 instead.",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H203",
+      "hazard_class": "Explosives",
+      "category": "Division 1.3",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Explosive; fire, blast or projection hazard",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.1.2 (in force). UN GHS Rev.10 deleted this code; Rev.10 uses H209, H210 and H211 instead.",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H204",
+      "hazard_class": "Explosives",
+      "category": "Division 1.4",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Warning",
+      "statement": "Fire or projection hazard",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.1.2 (in force). UN GHS Rev.10 deleted this code; Rev.10 uses H209, H210 and H211 instead.",
+      "pictogram_note": "Exploding bomb. GHS Rev.10 Category 2C uses the exclamation mark for the same statement; see that row."
+    },
+    {
+      "code": "H205",
+      "hazard_class": "Explosives",
+      "category": "Division 1.5",
+      "pictograms": [],
+      "signal_word": "Danger",
+      "statement": "May mass explode in fire",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.1.2 (in force). UN GHS Rev.10 deleted this code; Rev.10 uses H209, H210 and H211 instead.",
+      "pictogram_note": "No pictogram. EU CLP Annex I Table 2.1.2 assigns no symbol to Division 1.5."
+    },
+    {
+      "code": "H200",
+      "hazard_class": "Explosives",
+      "category": "deleted in GHS Rev.10",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "Unstable explosive",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 3 Table A3.1.1. Deleted: no pictogram and no signal word are assigned to this code in Rev.10.",
+      "pictogram_note": "No pictogram. Deleted in UN GHS Rev.10 Annex 3; the code is not used."
+    },
+    {
+      "code": "H201",
+      "hazard_class": "Explosives",
+      "category": "deleted in GHS Rev.10",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "Explosive; mass explosion hazard",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 3 Table A3.1.1. Deleted: no pictogram and no signal word are assigned to this code in Rev.10.",
+      "pictogram_note": "No pictogram. Deleted in UN GHS Rev.10 Annex 3; the code is not used."
+    },
+    {
+      "code": "H202",
+      "hazard_class": "Explosives",
+      "category": "deleted in GHS Rev.10",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "Explosive; severe projection hazard",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 3 Table A3.1.1. Deleted: no pictogram and no signal word are assigned to this code in Rev.10.",
+      "pictogram_note": "No pictogram. Deleted in UN GHS Rev.10 Annex 3; the code is not used."
+    },
+    {
+      "code": "H203",
+      "hazard_class": "Explosives",
+      "category": "deleted in GHS Rev.10",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "Explosive; fire, blast or projection hazard",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 3 Table A3.1.1. Deleted: no pictogram and no signal word are assigned to this code in Rev.10.",
+      "pictogram_note": "No pictogram. Deleted in UN GHS Rev.10 Annex 3; the code is not used."
+    },
+    {
+      "code": "H205",
+      "hazard_class": "Explosives",
+      "category": "deleted in GHS Rev.10",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "May mass explode in fire",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 3 Table A3.1.1. Deleted: no pictogram and no signal word are assigned to this code in Rev.10.",
+      "pictogram_note": "No pictogram. Deleted in UN GHS Rev.10 Annex 3; the code is not used."
+    },
+    {
+      "code": "H209",
+      "hazard_class": "Explosives",
+      "category": "1 and 2A",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Explosive",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3",
+      "pictogram_note": "Exploding bomb. Not used in in-force EU CLP."
+    },
+    {
+      "code": "H204",
+      "hazard_class": "Explosives",
+      "category": "2B",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Warning",
+      "statement": "Fire or projection hazard",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H204",
+      "hazard_class": "Explosives",
+      "category": "2C",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "Fire or projection hazard",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3",
+      "pictogram_note": "Exclamation mark. Category 2C does not use the exploding bomb."
+    },
+    {
+      "code": "H210",
+      "hazard_class": "Explosives",
+      "category": "1",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Very sensitive",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3",
+      "pictogram_note": "Additional statement for Category 1, used with H209. The exploding bomb and Danger belong to that category. Not used in in-force EU CLP."
+    },
+    {
+      "code": "H211",
+      "hazard_class": "Explosives",
+      "category": "1",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "May be sensitive",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3",
+      "pictogram_note": "Additional statement for Category 1, used with H209 when sensitivity data are insufficient. The exploding bomb and Danger belong to that category. Not used in in-force EU CLP."
+    },
+    {
+      "code": "H206",
+      "hazard_class": "Desensitized explosives",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Fire, blast or projection hazard; increased risk of explosion if desensitizing agent is reduced",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Table 2.17.2. In-force EU CLP still assigns the exploding bomb to Categories 1 to 3.",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H206",
+      "hazard_class": "Desensitized explosives",
+      "category": "1",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Fire, blast or projection hazard; increased risk of explosion if desensitizing agent is reduced",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.17.2 (in force, aligned with GHS before Rev.10). UN GHS Rev.10 Table 2.17.2 assigns the flame pictogram instead.",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H207",
+      "hazard_class": "Desensitized explosives",
+      "category": "2",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Fire or projection hazard; increased risk of explosion if desensitizing agent is reduced",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Table 2.17.2. In-force EU CLP still assigns the exploding bomb to Categories 1 to 3.",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H207",
+      "hazard_class": "Desensitized explosives",
+      "category": "3",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Fire or projection hazard; increased risk of explosion if desensitizing agent is reduced",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Table 2.17.2. In-force EU CLP still assigns the exploding bomb to Categories 1 to 3.",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H207",
+      "hazard_class": "Desensitized explosives",
+      "category": "2",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Fire or projection hazard; increased risk of explosion if desensitizing agent is reduced",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.17.2 (in force, aligned with GHS before Rev.10). UN GHS Rev.10 Table 2.17.2 assigns the flame pictogram instead.",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H207",
+      "hazard_class": "Desensitized explosives",
+      "category": "3",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Warning",
+      "statement": "Fire or projection hazard; increased risk of explosion if desensitizing agent is reduced",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex I Table 2.17.2 (in force, aligned with GHS before Rev.10). UN GHS Rev.10 Table 2.17.2 assigns the flame pictogram instead.",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H208",
+      "hazard_class": "Desensitized explosives",
+      "category": "4",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Fire hazard; increased risk of explosion if desensitizing agent is reduced",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame in both UN GHS Rev.10 and in-force EU CLP."
+    },
+    {
+      "code": "H220",
+      "hazard_class": "Flammable gases",
+      "category": "1A",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Extremely flammable gas",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H221",
+      "hazard_class": "Flammable gases",
+      "category": "1B",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Flammable gas",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H221",
+      "hazard_class": "Flammable gases",
+      "category": "2",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "Flammable gas",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "No pictogram."
+    },
+    {
+      "code": "H230",
+      "hazard_class": "Flammable gases",
+      "category": "1A, chemically unstable gas A",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "May react explosively even in the absence of air",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Additional statement, used with H220. Flame and Danger are the Category 1A label elements."
+    },
+    {
+      "code": "H231",
+      "hazard_class": "Flammable gases",
+      "category": "1A, chemically unstable gas B",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "May react explosively even in the absence of air at elevated pressure and/or temperature",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Additional statement, used with H220. Flame and Danger are the Category 1A label elements."
+    },
+    {
+      "code": "H232",
+      "hazard_class": "Flammable gases",
+      "category": "1A, pyrophoric gas",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "May ignite spontaneously if exposed to air",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Additional statement, used with H220. Flame and Danger are the Category 1A label elements."
+    },
+    {
+      "code": "H222",
+      "hazard_class": "Aerosols",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Extremely flammable aerosol",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame. Also uses H229."
+    },
+    {
+      "code": "H223",
+      "hazard_class": "Aerosols",
+      "category": "2",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Flammable aerosol",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame. Also uses H229."
+    },
+    {
+      "code": "H229",
+      "hazard_class": "Aerosols",
+      "category": "3",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "Pressurized container: may burst if heated",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "No pictogram. Category 3 has no symbol. Categories 1 and 2 also print H229, but their flame pictogram is carried by H222 or H223 (Danger for Category 1, Warning for Category 2)."
+    },
+    {
+      "code": "H224",
+      "hazard_class": "Flammable liquids",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Extremely flammable liquid and vapour",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H225",
+      "hazard_class": "Flammable liquids",
+      "category": "2",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Highly flammable liquid and vapour",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H226",
+      "hazard_class": "Flammable liquids",
+      "category": "3",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Flammable liquid and vapour",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H227",
+      "hazard_class": "Flammable liquids",
+      "category": "4",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "Combustible liquid",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram."
+    },
+    {
+      "code": "H228",
+      "hazard_class": "Flammable solids",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Flammable solid",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H228",
+      "hazard_class": "Flammable solids",
+      "category": "2",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Flammable solid",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H240",
+      "hazard_class": "Self-reactive substances and mixtures",
+      "category": "Type A",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Heating may cause an explosion",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H241",
+      "hazard_class": "Self-reactive substances and mixtures",
+      "category": "Type B",
+      "pictograms": [
+        "GHS01",
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Heating may cause a fire or explosion",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exploding bomb and flame."
+    },
+    {
+      "code": "H242",
+      "hazard_class": "Self-reactive substances and mixtures",
+      "category": "Type C and D",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Heating may cause a fire",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H242",
+      "hazard_class": "Self-reactive substances and mixtures",
+      "category": "Type E and F",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Heating may cause a fire",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H240",
+      "hazard_class": "Organic peroxides",
+      "category": "Type A",
+      "pictograms": [
+        "GHS01"
+      ],
+      "signal_word": "Danger",
+      "statement": "Heating may cause an explosion",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exploding bomb."
+    },
+    {
+      "code": "H241",
+      "hazard_class": "Organic peroxides",
+      "category": "Type B",
+      "pictograms": [
+        "GHS01",
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Heating may cause a fire or explosion",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exploding bomb and flame."
+    },
+    {
+      "code": "H242",
+      "hazard_class": "Organic peroxides",
+      "category": "Type C and D",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Heating may cause a fire",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H242",
+      "hazard_class": "Organic peroxides",
+      "category": "Type E and F",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Heating may cause a fire",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H250",
+      "hazard_class": "Pyrophoric liquids",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Catches fire spontaneously if exposed to air",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H250",
+      "hazard_class": "Pyrophoric solids",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Catches fire spontaneously if exposed to air",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H251",
+      "hazard_class": "Self-heating substances and mixtures",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "Self-heating; may catch fire",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H252",
+      "hazard_class": "Self-heating substances and mixtures",
+      "category": "2",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "Self-heating in large quantities; may catch fire",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H260",
+      "hazard_class": "Substances and mixtures which in contact with water emit flammable gases",
+      "category": "1",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "In contact with water releases flammable gases which may ignite spontaneously",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H261",
+      "hazard_class": "Substances and mixtures which in contact with water emit flammable gases",
+      "category": "2",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Danger",
+      "statement": "In contact with water releases flammable gas",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H261",
+      "hazard_class": "Substances and mixtures which in contact with water emit flammable gases",
+      "category": "3",
+      "pictograms": [
+        "GHS02"
+      ],
+      "signal_word": "Warning",
+      "statement": "In contact with water releases flammable gas",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame."
+    },
+    {
+      "code": "H270",
+      "hazard_class": "Oxidizing gases",
+      "category": "1",
+      "pictograms": [
+        "GHS03"
+      ],
+      "signal_word": "Danger",
+      "statement": "May cause or intensify fire; oxidizer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame over circle."
+    },
+    {
+      "code": "H271",
+      "hazard_class": "Oxidizing liquids",
+      "category": "1",
+      "pictograms": [
+        "GHS03"
+      ],
+      "signal_word": "Danger",
+      "statement": "May cause fire or explosion; strong oxidizer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame over circle."
+    },
+    {
+      "code": "H272",
+      "hazard_class": "Oxidizing liquids",
+      "category": "2",
+      "pictograms": [
+        "GHS03"
+      ],
+      "signal_word": "Danger",
+      "statement": "May intensify fire; oxidizer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame over circle."
+    },
+    {
+      "code": "H272",
+      "hazard_class": "Oxidizing liquids",
+      "category": "3",
+      "pictograms": [
+        "GHS03"
+      ],
+      "signal_word": "Warning",
+      "statement": "May intensify fire; oxidizer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame over circle."
+    },
+    {
+      "code": "H271",
+      "hazard_class": "Oxidizing solids",
+      "category": "1",
+      "pictograms": [
+        "GHS03"
+      ],
+      "signal_word": "Danger",
+      "statement": "May cause fire or explosion; strong oxidizer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame over circle."
+    },
+    {
+      "code": "H272",
+      "hazard_class": "Oxidizing solids",
+      "category": "2",
+      "pictograms": [
+        "GHS03"
+      ],
+      "signal_word": "Danger",
+      "statement": "May intensify fire; oxidizer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame over circle."
+    },
+    {
+      "code": "H272",
+      "hazard_class": "Oxidizing solids",
+      "category": "3",
+      "pictograms": [
+        "GHS03"
+      ],
+      "signal_word": "Warning",
+      "statement": "May intensify fire; oxidizer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Flame over circle."
+    },
+    {
+      "code": "H282",
+      "hazard_class": "Chemicals under pressure",
+      "category": "1",
+      "pictograms": [
+        "GHS02",
+        "GHS04"
+      ],
+      "signal_word": "Danger",
+      "statement": "Extremely flammable chemical under pressure: May explode if heated",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "Flame and gas cylinder."
+    },
+    {
+      "code": "H283",
+      "hazard_class": "Chemicals under pressure",
+      "category": "2",
+      "pictograms": [
+        "GHS02",
+        "GHS04"
+      ],
+      "signal_word": "Warning",
+      "statement": "Flammable chemical under pressure: May explode if heated",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "Flame and gas cylinder."
+    },
+    {
+      "code": "H284",
+      "hazard_class": "Chemicals under pressure",
+      "category": "3",
+      "pictograms": [
+        "GHS04"
+      ],
+      "signal_word": "Warning",
+      "statement": "Chemical under pressure: May explode if heated",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "Gas cylinder."
+    },
+    {
+      "code": "H290",
+      "hazard_class": "Corrosive to metals",
+      "category": "1",
+      "pictograms": [
+        "GHS05"
+      ],
+      "signal_word": "Warning",
+      "statement": "May be corrosive to metals",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Corrosion."
+    },
+    {
+      "code": "H280",
+      "hazard_class": "Gases under pressure",
+      "category": "Compressed gas, liquefied gas and dissolved gas",
+      "pictograms": [
+        "GHS04"
+      ],
+      "signal_word": "Warning",
+      "statement": "Contains gas under pressure; may explode if heated",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Gas cylinder."
+    },
+    {
+      "code": "H281",
+      "hazard_class": "Gases under pressure",
+      "category": "Refrigerated liquefied gas",
+      "pictograms": [
+        "GHS04"
+      ],
+      "signal_word": "Warning",
+      "statement": "Contains refrigerated gas; may cause cryogenic burns or injury",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Gas cylinder."
+    },
+    {
+      "code": "H300",
+      "hazard_class": "Acute toxicity, oral",
+      "category": "1 and 2",
+      "pictograms": [
+        "GHS06"
+      ],
+      "signal_word": "Danger",
+      "statement": "Fatal if swallowed",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Skull and crossbones."
+    },
+    {
+      "code": "H301",
+      "hazard_class": "Acute toxicity, oral",
+      "category": "3",
+      "pictograms": [
+        "GHS06"
+      ],
+      "signal_word": "Danger",
+      "statement": "Toxic if swallowed",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Skull and crossbones."
+    },
+    {
+      "code": "H302",
+      "hazard_class": "Acute toxicity, oral",
+      "category": "4",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "Harmful if swallowed",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark."
+    },
+    {
+      "code": "H303",
+      "hazard_class": "Acute toxicity, oral",
+      "category": "5",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "May be harmful if swallowed",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram."
+    },
+    {
+      "code": "H310",
+      "hazard_class": "Acute toxicity, dermal",
+      "category": "1 and 2",
+      "pictograms": [
+        "GHS06"
+      ],
+      "signal_word": "Danger",
+      "statement": "Fatal in contact with skin",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Skull and crossbones."
+    },
+    {
+      "code": "H311",
+      "hazard_class": "Acute toxicity, dermal",
+      "category": "3",
+      "pictograms": [
+        "GHS06"
+      ],
+      "signal_word": "Danger",
+      "statement": "Toxic in contact with skin",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Skull and crossbones."
+    },
+    {
+      "code": "H312",
+      "hazard_class": "Acute toxicity, dermal",
+      "category": "4",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "Harmful in contact with skin",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark."
+    },
+    {
+      "code": "H313",
+      "hazard_class": "Acute toxicity, dermal",
+      "category": "5",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "May be harmful in contact with skin",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram."
+    },
+    {
+      "code": "H330",
+      "hazard_class": "Acute toxicity, inhalation",
+      "category": "1 and 2",
+      "pictograms": [
+        "GHS06"
+      ],
+      "signal_word": "Danger",
+      "statement": "Fatal if inhaled",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Skull and crossbones."
+    },
+    {
+      "code": "H331",
+      "hazard_class": "Acute toxicity, inhalation",
+      "category": "3",
+      "pictograms": [
+        "GHS06"
+      ],
+      "signal_word": "Danger",
+      "statement": "Toxic if inhaled",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Skull and crossbones."
+    },
+    {
+      "code": "H332",
+      "hazard_class": "Acute toxicity, inhalation",
+      "category": "4",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "Harmful if inhaled",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark."
+    },
+    {
+      "code": "H333",
+      "hazard_class": "Acute toxicity, inhalation",
+      "category": "5",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "May be harmful if inhaled",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram."
+    },
+    {
+      "code": "H314",
+      "hazard_class": "Skin corrosion/irritation",
+      "category": "1, 1A, 1B and 1C",
+      "pictograms": [
+        "GHS05"
+      ],
+      "signal_word": "Danger",
+      "statement": "Causes severe skin burns and eye damage",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Corrosion."
+    },
+    {
+      "code": "H315",
+      "hazard_class": "Skin corrosion/irritation",
+      "category": "2",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "Causes skin irritation",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark.",
+      "precedence_group": "skin_irritation"
+    },
+    {
+      "code": "H316",
+      "hazard_class": "Skin corrosion/irritation",
+      "category": "3",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "Causes mild skin irritation",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram."
+    },
+    {
+      "code": "H318",
+      "hazard_class": "Serious eye damage/eye irritation",
+      "category": "1",
+      "pictograms": [
+        "GHS05"
+      ],
+      "signal_word": "Danger",
+      "statement": "Causes serious eye damage",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Corrosion."
+    },
+    {
+      "code": "H319",
+      "hazard_class": "Serious eye damage/eye irritation",
+      "category": "2/2A (EU CLP Category 2)",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "Causes serious eye irritation",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark.",
+      "precedence_group": "eye_irritation"
+    },
+    {
+      "code": "H320",
+      "hazard_class": "Serious eye damage/eye irritation",
+      "category": "2B",
+      "pictograms": [],
+      "signal_word": "Warning",
+      "statement": "Causes eye irritation",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram."
+    },
+    {
+      "code": "H334",
+      "hazard_class": "Respiratory sensitization",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May cause allergy or asthma symptoms or breathing difficulties if inhaled",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard.",
+      "precedence_group": "respiratory_sensitisation"
+    },
+    {
+      "code": "H317",
+      "hazard_class": "Skin sensitization",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "May cause an allergic skin reaction",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark.",
+      "precedence_group": "skin_sensitisation"
+    },
+    {
+      "code": "H340",
+      "hazard_class": "Germ cell mutagenicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May cause genetic defects",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H341",
+      "hazard_class": "Germ cell mutagenicity",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "Suspected of causing genetic defects",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H342",
+      "hazard_class": "Germ cell mutagenicity",
+      "category": "not assigned",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "May cause heritable genetic defects",
+      "systems": [],
+      "source": "Not a hazard statement in UN GHS Rev.10 or EU CLP. Present only in this library's statement list. No pictogram is assigned.",
+      "pictogram_note": "No pictogram. H342 is not a hazard statement in UN GHS Rev.10 or EU CLP."
+    },
+    {
+      "code": "H350",
+      "hazard_class": "Carcinogenicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May cause cancer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H350i",
+      "hazard_class": "Carcinogenicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May cause cancer by inhalation",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H351",
+      "hazard_class": "Carcinogenicity",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "Suspected of causing cancer",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H360",
+      "hazard_class": "Reproductive toxicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May damage fertility or the unborn child",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H361",
+      "hazard_class": "Reproductive toxicity",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "Suspected of damaging fertility or the unborn child",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H362",
+      "hazard_class": "Reproductive toxicity, effects on or via lactation",
+      "category": "Additional category",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "May cause harm to breast-fed children",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "No pictogram and no signal word."
+    },
+    {
+      "code": "H360F",
+      "hazard_class": "Reproductive toxicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May damage fertility",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H360D",
+      "hazard_class": "Reproductive toxicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May damage the unborn child",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H360FD",
+      "hazard_class": "Reproductive toxicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May damage fertility. May damage the unborn child",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H360Fd",
+      "hazard_class": "Reproductive toxicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May damage fertility. Suspected of damaging the unborn child",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H360Df",
+      "hazard_class": "Reproductive toxicity",
+      "category": "1, 1A and 1B",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May damage the unborn child. Suspected of damaging fertility",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H361f",
+      "hazard_class": "Reproductive toxicity",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "Suspected of damaging fertility",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H361d",
+      "hazard_class": "Reproductive toxicity",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "Suspected of damaging the unborn child",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H361fd",
+      "hazard_class": "Reproductive toxicity",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "Suspected of damaging fertility. Suspected of damaging the unborn child",
+      "systems": [
+        "clp"
+      ],
+      "source": "EU CLP Annex III. Same pictogram and signal word as the GHS statement it specialises (UN GHS Rev.10 Annex 1).",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H370",
+      "hazard_class": "Specific target organ toxicity, single exposure",
+      "category": "1",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "Causes damage to organs",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H371",
+      "hazard_class": "Specific target organ toxicity, single exposure",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "May cause damage to organs",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H335",
+      "hazard_class": "Specific target organ toxicity, single exposure; respiratory tract irritation",
+      "category": "3",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "May cause respiratory irritation",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark."
+    },
+    {
+      "code": "H336",
+      "hazard_class": "Specific target organ toxicity, single exposure; narcotic effects",
+      "category": "3",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "May cause drowsiness or dizziness",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark."
+    },
+    {
+      "code": "H372",
+      "hazard_class": "Specific target organ toxicity, repeated exposure",
+      "category": "1",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "Causes damage to organs through prolonged or repeated exposure",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H373",
+      "hazard_class": "Specific target organ toxicity, repeated exposure",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "May cause damage to organs through prolonged or repeated exposure",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H304",
+      "hazard_class": "Aspiration hazard",
+      "category": "1",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Danger",
+      "statement": "May be fatal if swallowed and enters airways",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Health hazard."
+    },
+    {
+      "code": "H305",
+      "hazard_class": "Aspiration hazard",
+      "category": "2",
+      "pictograms": [
+        "GHS08"
+      ],
+      "signal_word": "Warning",
+      "statement": "May be harmful if swallowed and enters airways",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "Health hazard. EU CLP does not use aspiration Category 2. UN GHS Rev.10 Table 3.10.2 assigns this pictogram."
+    },
+    {
+      "code": "H400",
+      "hazard_class": "Hazardous to the aquatic environment, acute",
+      "category": "1",
+      "pictograms": [
+        "GHS09"
+      ],
+      "signal_word": "Warning",
+      "statement": "Very toxic to aquatic life",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Environment."
+    },
+    {
+      "code": "H401",
+      "hazard_class": "Hazardous to the aquatic environment, acute",
+      "category": "2",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "Toxic to aquatic life",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram and no signal word."
+    },
+    {
+      "code": "H402",
+      "hazard_class": "Hazardous to the aquatic environment, acute",
+      "category": "3",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "Harmful to aquatic life",
+      "systems": [
+        "ghs"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3 (this category is not used in EU CLP)",
+      "pictogram_note": "No pictogram and no signal word."
+    },
+    {
+      "code": "H410",
+      "hazard_class": "Hazardous to the aquatic environment, long-term",
+      "category": "1",
+      "pictograms": [
+        "GHS09"
+      ],
+      "signal_word": "Warning",
+      "statement": "Very toxic to aquatic life with long lasting effects",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Environment."
+    },
+    {
+      "code": "H411",
+      "hazard_class": "Hazardous to the aquatic environment, long-term",
+      "category": "2",
+      "pictograms": [
+        "GHS09"
+      ],
+      "signal_word": null,
+      "statement": "Toxic to aquatic life with long lasting effects",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Environment pictogram. No signal word."
+    },
+    {
+      "code": "H412",
+      "hazard_class": "Hazardous to the aquatic environment, long-term",
+      "category": "3",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "Harmful to aquatic life with long lasting effects",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "No pictogram and no signal word."
+    },
+    {
+      "code": "H413",
+      "hazard_class": "Hazardous to the aquatic environment, long-term",
+      "category": "4",
+      "pictograms": [],
+      "signal_word": null,
+      "statement": "May cause long lasting harmful effects to aquatic life",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "No pictogram and no signal word."
+    },
+    {
+      "code": "H420",
+      "hazard_class": "Hazardous to the ozone layer",
+      "category": "1",
+      "pictograms": [
+        "GHS07"
+      ],
+      "signal_word": "Warning",
+      "statement": "Harms public health and the environment by destroying ozone in the upper atmosphere",
+      "systems": [
+        "ghs",
+        "clp"
+      ],
+      "source": "UN GHS Rev.10 Annex 1 and Annex 3; EU CLP Annex I",
+      "pictogram_note": "Exclamation mark."
+    }
+  ]
+}
